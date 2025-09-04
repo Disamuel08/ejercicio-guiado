@@ -1,0 +1,53 @@
+nav {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.logo {
+    width: 120px;
+}
+
+.navLink {
+    text-decoration: none;
+    color: black;
+    font-size: 19px;
+    padding: 10px;
+    border-radius: 12px;
+    transition: 0.3s;
+
+}
+
+.navLink:hover {
+    background-color: black;
+    color: white;
+    transition: 0.3s;
+}
+
+.banner {
+    min-height: 200px;
+    text-align: center;
+}
+
+.beige{
+    background-color: beige;
+}
+
+.light{
+    background-color: bisque;
+}
+
+.boton {
+    text-decoration: none;
+    color: white;
+    background-color: darkred;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.footer {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: whitesmoke;
+}
